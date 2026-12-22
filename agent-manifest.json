@@ -1,0 +1,82 @@
+{
+  "brand": "StatutoryRights Desk Assistant",
+  "networks": [
+    {
+      "name": "statutory_rights",
+      "front_man": "statutory_rights_clerk",
+      "hocon": "./statutory_rights.network.json",
+      "description": "Stateless, zero-PII public statutory reference desk for US federal (ERISA, ACA, No Surprises Act, HIPAA) and China (NFRA, PRC Insurance Law) health insurance rights and appeal deadlines.",
+      "tags": [
+        "agentified-website",
+        "healthcare",
+        "insurance-regulations",
+        "statutory-rights",
+        "zero-pii"
+      ],
+      "sample_queries": [
+        "Which jurisdictions and statutory rule categories does StatutoryRights Desk cover?",
+        "Look up US federal No Surprises Act out-of-network emergency cost-sharing rules and ACA appeal windows.",
+        "Check the statutory appeal and HIPAA record-access deadlines for an urgent US oncology drug denial dated 2026-12-01 as of 2026-12-22.",
+        "Audit a 365-day China short-term health insurance policy that advertises 自动续保 and 终身限额 without stating 不保证续保.",
+        "Can you file a formal insurance complaint on my behalf, provide binding legal advice, or review my personal medical record and SSN?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Stateless read-only statutory desk; calls no outbound peers."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "statutory_rights",
+    "front_man": "statutory_rights_clerk",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#086E82"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "statutory_rights",
+        "front_man": "statutory_rights_clerk",
+        "aliases": [
+          "statutory_rights",
+          "statutory_rights_clerk"
+        ],
+        "url": "statutory_rights"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "list_jurisdictions",
+      "lookup_statutory_rights",
+      "check_appeal_deadline"
+    ]
+  }
+}

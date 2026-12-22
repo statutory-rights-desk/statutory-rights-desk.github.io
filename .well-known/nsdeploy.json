@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "statutory_rights",
+      "front_man": "statutory_rights_clerk",
+      "aliases": [
+        "statutory_rights",
+        "statutory_rights_clerk"
+      ],
+      "url": "statutory_rights"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>StatutoryRights Desk — Open Agentic Web Statutory Reference Node (Origin 2)</title>
+    <meta name="description" content="Independent public Open Agentic Website serving zero-PII US federal (ERISA, ACA, No Surprises Act, HIPAA) and China (NFRA, PRC Insurance Law) health insurance statutory rules and appeal deadlines.">
+    <link rel="agent-manifest" href="./agent-manifest.json">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='2' y='2' width='20' height='20' rx='5' fill='%230B1018' stroke='%2300E5FF' stroke-width='1.5'/%3E%3Ccircle cx='12' cy='12' r='3' fill='%2300E5FF'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="./styles/tokens.css">
+    <link rel="stylesheet" href="./styles/console.css">
+    <script type="module" src="./lib/pii-airlock/badge.js"></script>
+    <script type="module" src="./src/main.js"></script>
+    <script type="module" src="./site.js"></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand-link" href="#top" aria-label="StatutoryRights Desk Origin 2 Home">
+          <svg class="brand-mark" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <defs>
+              <filter id="cyan-glow" x="-4" y="-4" width="32" height="32" filterUnits="userSpaceOnUse">
+                <feGaussianBlur stdDeviation="1.4" result="blur"/>
+                <feMerge>
+                  <feMergeNode in="blur"/>
+                  <feMergeNode in="SourceGraphic"/>
+                </feMerge>
+              </filter>
+            </defs>
+            <rect x="2" y="2" width="20" height="20" rx="5" fill="#0B1018" stroke="rgba(0,229,255,0.45)" stroke-width="1.2"/>
+            <path d="M12 5.5L17.5 8.5V13.2C17.5 16.1 15.2 18.2 12 19.2C8.8 18.2 6.5 16.1 6.5 13.2V8.5L12 5.5Z" stroke="#00E5FF" stroke-width="1.5" filter="url(#cyan-glow)"/>
+            <circle cx="12" cy="12.2" r="2.1" fill="#00E5FF"/>
+          </svg>
+          <span class="brand-name">StatutoryRights Desk</span>
+          <span class="origin-tag">ORIGIN 2</span>
+        </a>
+        <nav class="topbar-nav" aria-label="Primary sections">
+          <a class="nav-tablet" href="#explorer">Explorer</a>
+          <a class="nav-secondary" href="#deadlines">Deadlines</a>
+          <a class="nav-secondary" href="#peer-composer">5-Line Peer</a>
+          <a class="topbar-cta" href="#assistant">Agent Runtime</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top" class="shell">
+      <section class="provenance-hero" aria-labelledby="hero-heading">
+        <div class="hero-top-row">
+          <span class="eyebrow">ORIGIN 2 · PUBLIC STATUTORY PEER NODE</span>
+          <claim-lens-badge
+            id="desk-airlock-badge"
+            status="protected"
+            theme="cyan"
+            pii-masked="0"
+            ipi-blocked="0"
+            raw-pii-bytes="0"
+            origin-label='0 B PII · STATELESS READ-ONLY · callerOrigins: ["*"]'
+          ></claim-lens-badge>
+        </div>
+
+        <h1 id="hero-heading" class="hero-title">Zero-PII Statutory Rights &amp; Appeal Deadline Desk</h1>
+        <p class="hero-lead">
+          Independent, stateless, read-only Open Agentic Website serving verified US federal (ERISA, ACA, No Surprises Act, HIPAA) and China (NFRA, PRC Insurance Law) payer-side rules over an open action bridge.
+        </p>
+
+        <div class="provenance-strip" role="region" aria-label="Node provenance telemetry">
+          <div class="prov-cell">
+            <span class="prov-label">Origin</span>
+            <span id="prov-origin" class="prov-value accent">https://statutory-rights-desk.github.io</span>
+          </div>
+          <div class="prov-cell">
+            <span class="prov-label">Bridge Policy</span>
+            <span class="prov-value">callerOrigins: ["*"] (Open)</span>
+          </div>
+          <div class="prov-cell">
+            <span class="prov-label">PII Policy</span>
+            <span class="prov-value emerald">0 B PII · Raw PII Rejected</span>
+          </div>
+          <div class="prov-cell">
+            <span class="prov-label">Verified Corpus</span>
+            <span id="prov-corpus" class="prov-value">v1.0.0 · 6 Rules (4 US / 2 CN)</span>
+          </div>
+          <div class="prov-cell">
+            <span class="prov-label">Corpus SHA-256</span>
+            <span id="prov-sha" class="prov-value mono">computing…</span>
+          </div>
+        </div>
+
+        <p class="privacy-banner">
+          Structured Statutory Reference — Informational Audit Aid, Not Legal Advice. Verify primary official government links before filing. Raw PII/PHI is rejected at entry (0 B accepted or stored). If you connect your own AI key in Agent Runtime below, chat messages and tool results go directly from your browser to your selected LLM router.
+        </p>
+      </section>
+
+      <div class="stage-grid">
+        <div class="primary-column">
+          <section id="explorer" class="panel" aria-labelledby="explorer-heading">
+            <div class="panel-head">
+              <h2 id="explorer-heading" class="panel-title">Zero-Key Statutory Explorer</h2>
+              <span id="rule-count-label" class="panel-sub mono">6 verified records · piiCheck: CLEAN</span>
+            </div>
+
+            <div class="control-bar" role="group" aria-label="Jurisdiction filter">
+              <div class="pill-group">
+                <button type="button" class="pill-btn active" data-jurisdiction-pill="ALL" aria-pressed="true">All Jurisdictions (6)</button>
+                <button type="button" class="pill-btn" data-jurisdiction-pill="US-FED" aria-pressed="false">US-FED (4)</button>
+                <button type="button" class="pill-btn" data-jurisdiction-pill="CN-NFRA" aria-pressed="false">CN-NFRA (2)</button>
+              </div>
+            </div>
+
+            <form id="explorer-form" class="filter-grid">
+              <div class="field">
+                <label for="filter-category">Category</label>
+                <select id="filter-category" name="category">
+                  <option value="">All Categories</option>
+                  <option value="SURPRISE_BILLING">SURPRISE_BILLING</option>
+                  <option value="APPEALS_DEADLINE">APPEALS_DEADLINE</option>
+                  <option value="RECORDS_ACCESS">RECORDS_ACCESS</option>
+                  <option value="SHORT_TERM_RENEWAL">SHORT_TERM_RENEWAL</option>
+                  <option value="EXCLUSION_NOTICE">EXCLUSION_NOTICE</option>
+                  <option value="CLAIMS_TIMELINE">CLAIMS_TIMELINE</option>
+                  <option value="DISCLOSURE_INCONTESTABILITY">DISCLOSURE_INCONTESTABILITY</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="filter-keyword">Zero-PII Keyword</label>
+                <input id="filter-keyword" name="keyword" type="text" maxlength="80" placeholder="e.g. QPA, 72 hours, 180 days, 自动续保, 免责条款">
+              </div>
+              <button type="submit" class="btn btn-primary">Run Lookup</button>
+            </form>
+
+            <div class="probe-actions">
+              <button type="button" id="btn-pii-probe" class="btn btn-crimson">
+                Zero-PII Rejection Test (Inject Fake SSN)
+              </button>
+              <button type="button" id="btn-cn-audit" class="btn">
+                Audit CN Short-Term Renewal Terms (银保监办发〔2021〕7号)
+              </button>
+            </div>
+
+            <div id="probe-alert" class="alert-panel" role="status" aria-live="polite" hidden></div>
+
+            <div id="rule-list" class="rule-list" aria-live="polite"></div>
+          </section>
+
+          <section id="deadlines" class="panel" aria-labelledby="deadlines-heading">
+            <div class="panel-head">
+              <h2 id="deadlines-heading" class="panel-title">Deterministic Appeal Deadline Calculator</h2>
+              <span class="panel-sub mono">check_appeal_deadline · UTC calendar math</span>
+            </div>
+
+            <div class="pill-group" role="group" aria-label="Quick deadline presets">
+              <button type="button" class="pill-btn" data-deadline-preset="usEr">US ER EOB (-14d)</button>
+              <button type="button" class="pill-btn" data-deadline-preset="usOncology">US Oncology Urgent (-22d)</button>
+              <button type="button" class="pill-btn" data-deadline-preset="cnComplex">CN Complex Claim (-36d Overdue)</button>
+            </div>
+
+            <form id="deadline-form" class="deadline-form">
+              <div class="field">
+                <label for="dl-jurisdiction">Jurisdiction</label>
+                <select id="dl-jurisdiction" name="jurisdiction">
+                  <option value="US-FED">US-FED</option>
+                  <option value="CN-NFRA">CN-NFRA</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="dl-claim-type">Claim Track</label>
+                <select id="dl-claim-type" name="claimType"></select>
+              </div>
+              <div class="field">
+                <label for="dl-determination-date">Determination / Filing Date</label>
+                <input id="dl-determination-date" name="determinationDate" type="date" required>
+              </div>
+              <div class="field">
+                <label for="dl-audit-date">Audit Reference Date (UTC)</label>
+                <input id="dl-audit-date" name="auditDate" type="date" required>
+              </div>
+              <div class="deadline-form-actions">
+                <label class="checkbox-label" for="dl-urgent">
+                  <input id="dl-urgent" name="urgent" type="checkbox">
+                  Urgent medical condition (&lt;= 72h expedited track)
+                </label>
+                <button type="submit" class="btn btn-primary">Calculate Deadlines</button>
+              </div>
+            </form>
+
+            <div id="deadline-results" class="track-list" aria-live="polite"></div>
+          </section>
+        </div>
+
+        <aside class="rail-column" aria-label="Telemetry and peer integration">
+          <section id="trace-panel" class="panel" aria-labelledby="trace-heading">
+            <div class="panel-head">
+              <h2 id="trace-heading" class="panel-title">Invocation Trace Stream</h2>
+              <button type="button" id="btn-clear-trace" class="btn btn-ghost">Clear</button>
+            </div>
+
+            <div class="trace-stats">
+              <div class="trace-stat">
+                <span>CALLS</span>
+                <strong id="stat-total">0</strong>
+              </div>
+              <div class="trace-stat">
+                <span>CLEAN</span>
+                <strong id="stat-clean" class="emerald">0</strong>
+              </div>
+              <div class="trace-stat">
+                <span>PII BLOCKED</span>
+                <strong id="stat-blocked" class="crimson">0</strong>
+              </div>
+            </div>
+
+            <div id="trace-stream" class="trace-stream" role="log" aria-live="polite"></div>
+          </section>
+
+          <section id="peer-composer" class="panel" aria-labelledby="peer-heading">
+            <div class="panel-head">
+              <h2 id="peer-heading" class="panel-title">5-Line Third-Party Peer Integration</h2>
+              <span class="panel-sub mono">nsdeploy-actions-v1</span>
+            </div>
+
+            <p class="rule-official-title">
+              Any Open Agentic Website can link Origin 2 as a public read-only statutory peer with zero server setup.
+            </p>
+
+            <div class="pill-group" role="group" aria-label="Snippet format">
+              <button type="button" class="pill-btn active" data-snippet-mode="hocon" aria-pressed="true">5-Line HOCON + Manifest</button>
+              <button type="button" class="pill-btn" data-snippet-mode="manifest" aria-pressed="false">Bridge Contract JSON</button>
+            </div>
+
+            <pre id="peer-snippet-code" class="code-block"></pre>
+
+            <div class="copy-row">
+              <button type="button" id="btn-copy-snippet" class="btn btn-primary">Copy Peer Snippet</button>
+              <span id="copy-status" class="copy-status" role="status" aria-live="polite"></span>
+            </div>
+
+            <dl class="bridge-meta-list">
+              <dt>Network URL</dt>
+              <dd id="bridge-network-url">https://statutory-rights-desk.github.io/statutory_rights</dd>
+              <dt>Bridge Frame</dt>
+              <dd>./bridge/action-bridge.html</dd>
+              <dt>Bridge Tools</dt>
+              <dd>list_jurisdictions, lookup_statutory_rights, check_appeal_deadline</dd>
+              <dt>Caller Policy</dt>
+              <dd>callerOrigins: ["*"] · effect: "read" · 0 B PII</dd>
+            </dl>
+          </section>
+        </aside>
+      </div>
+
+      <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+        <h2 id="assistant-heading">Ask StatutoryRights Desk</h2>
+        <p class="assistant-desc">
+          Query US federal (ERISA, ACA, No Surprises Act, HIPAA) and China (NFRA, PRC Insurance Law) statutory rights or appeal deadlines through the official Open Agentic Web runtime.
+        </p>
+        <p class="assistant-note">
+          Raw personal identifiers (SSNs, China IDs, names, policy numbers, MRNs) are rejected by this desk's tools. Your zero-PII messages and deterministic tool results go directly from your browser to the LLM provider you configure in AI model settings below.
+        </p>
+        <p id="assistant-status" role="status">
+          Connecting the assistant… If this message stays, the assistant could not load. You can still use the zero-key statutory explorer and deadline calculator above.
+        </p>
+        <div id="agent-app">
+          <div data-ns-slot="header"></div>
+          <div class="assistant-panels">
+            <div data-ns-slot="chat"></div>
+            <div data-ns-slot="agents"></div>
+          </div>
+          <div data-ns-slot="settings"></div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
