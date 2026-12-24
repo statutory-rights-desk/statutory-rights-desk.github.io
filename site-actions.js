@@ -101,8 +101,7 @@ const CHECK_APPEAL_DEADLINE_SCHEMA = {
     },
     urgent: {
       type: "boolean",
-      default: false,
-      description: "Set true when clinical urgency qualifies for <= 72-hour expedited review.",
+      description: "Optional; defaults to false. Set true when clinical urgency qualifies for <= 72-hour expedited review.",
     },
   },
 };
@@ -159,6 +158,9 @@ class StatutorySiteActions {
   }
 
   static runCheckAppealDeadline(args) {
+    if (args && typeof args === "object" && !Array.isArray(args)) {
+      return checkAppealDeadline({ ...args, urgent: args.urgent ?? false });
+    }
     return checkAppealDeadline(args);
   }
 }
